@@ -127,6 +127,9 @@ footer a{color:var(--navy);font-weight:800;display:inline-block;padding:6px 2px}
 .lb img{max-width:100%;max-height:88vh;border-radius:14px;background:#fff}
 .lb-close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:48px;height:48px;border-radius:50%;border:none;background:#fff;color:var(--navy);font-size:24px;font-weight:900;cursor:pointer}
 @media(min-width:760px){body{padding-bottom:0}.sticky{display:none}section{padding:72px 0}.hero{padding:64px 0 70px}.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}.diff-grid{grid-template-columns:repeat(3,1fr)}.authors{grid-template-columns:1fr 1fr}.temas{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}.step{flex-direction:column}.quem-grid{grid-template-columns:1fr 1fr}}
+.btn-wa{background:#fff;color:#1d6b36;border:2px solid #2e9e4f;box-shadow:none;margin-top:12px}
+.btn-wa:hover{background:#e9f7ee}
+.final .btn-wa{background:transparent;color:#b9f0c9;border-color:#2e9e4f;display:block;max-width:520px;margin:14px auto 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 <!-- Meta Pixel Code -->
@@ -146,6 +149,11 @@ document.addEventListener('DOMContentLoaded', function() {
   document.querySelectorAll('a[href*="pay.kiwify.com.br/ojFefPB"]').forEach(function(a) {
     a.addEventListener('click', function() {
       fbq('track', 'InitiateCheckout', {content_name: 'Atividades Cognitivas Etapa 1', value: 19.99, currency: 'BRL'});
+    });
+  });
+  document.querySelectorAll('a[href*="wa.me/5511983731196"]').forEach(function(a) {
+    a.addEventListener('click', function() {
+      fbq('track', 'Contact', {content_name: 'Amostra gratuita Etapa 1 WhatsApp'});
     });
   });
 });
@@ -274,6 +282,7 @@ src="https://www.facebook.com/tr?id=1810536513396755&ev=PageView&noscript=1"
       <div class="valor"><small>R$</small> 19,99</div>
       <p class="avista">à vista · pagamento único</p>
       <a class="btn btn-block" href="https://pay.kiwify.com.br/ojFefPB" rel="noopener">Comprar agora na Kiwify</a>
+      <a class="btn btn-block btn-wa" href="https://wa.me/5511983731196?text=Oi!%20Quero%20receber%20a%20atividade%20gratuita%20para%20crian%C3%A7as%20com%20TEA%20de%203%20a%205%20anos." target="_blank" rel="noopener">Prefere ver antes? Receba 1 atividade grátis no WhatsApp</a>
       <p class="micro">Compra segura pela Kiwify · Pix ou cartão</p>
     </div>
     <div class="garantia">
@@ -303,6 +312,7 @@ src="https://www.facebook.com/tr?id=1810536513396755&ev=PageView&noscript=1"
     <h2>Juntos pela inclusão, uma atividade de cada vez</h2>
     <p>Este material foi feito por um autista e pela mãe psicopedagoga dele, para que outras crianças autistas tenham atividades pensadas para o jeito delas de aprender — e para que quem cuida delas não precise fazer tudo sozinho.</p>
     <a class="btn" href="https://pay.kiwify.com.br/ojFefPB" rel="noopener">Quero o e-book por R$ 19,99</a>
+    <a class="btn btn-wa" href="https://wa.me/5511983731196?text=Oi!%20Quero%20receber%20a%20atividade%20gratuita%20para%20crian%C3%A7as%20com%20TEA%20de%203%20a%205%20anos." target="_blank" rel="noopener">Prefere ver antes? Receba 1 atividade grátis no WhatsApp</a>
     <p class="micro">Acesso imediato · Garantia de 7 dias · PDF para imprimir</p>
   </div>
 </section>
